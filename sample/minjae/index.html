@@ -1439,7 +1439,7 @@ function start(i) {
   ['title', 'credits'].forEach(id => show(id, false));
   S.i = i; S.queue = []; S.exprs = {}; S.outfits = {}; S.cast = []; next();
 }
-let unlocked = !GAME.password;
+let unlocked = !GAME.password || new URLSearchParams(location.search).get('pw') === GAME.password;
 function gate(go) {
   if (unlocked) return go();
   const pw = $('pw');
