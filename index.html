@@ -87,6 +87,7 @@ footer{padding:22px 18px 40px;text-align:center;font-size:13px;color:var(--muted
 .price{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin:0 0 20px}.price b{font-family:"Gowun Batang",serif;font-size:28px;color:#fff}.price span{font-size:14px;color:var(--gold)}.price s{font-size:16px;color:rgba(255,255,255,.55)}.price em{font-style:normal;font-size:13px;font-weight:700;color:#fff;background:#b8354c;border-radius:999px;padding:3px 10px}
 .final .in{gap:16px}
 .rv{margin-top:18px;max-width:360px;background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 10px 30px rgba(60,30,40,.08);color:#2e2320}.rv img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover}.rv .body{padding:16px 18px 18px}.rv .stars{color:#f5b301;font-size:20px;letter-spacing:2px}.rv .txt{margin:8px 0 10px;font-size:16px;line-height:1.7;word-break:keep-all}.rv .meta{font-size:13px;color:#8a7d76}
+.rvs-head{display:flex;align-items:center;justify-content:space-between;margin:22px 0 10px}.rvs-head b{font-size:15px;color:#b8354c}.rvs-nav{display:flex;gap:8px}.rvs-nav button{width:40px;height:40px;border-radius:50%;border:1px solid #e6d9c9;background:#fff;color:#2e2320;font-size:18px;cursor:pointer}.rvs{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x mandatory;padding:2px 2px 12px;-webkit-overflow-scrolling:touch;scrollbar-width:none}.rvs::-webkit-scrollbar{display:none}.rvs .rv{flex:0 0 78%;max-width:320px;margin:0;scroll-snap-align:start;border:1px solid #eee3dc}.rvs .rv .src{display:flex;justify-content:space-between;align-items:center}.rvs .rv .src span{font-size:12px;color:#8a7d76}.rvs .rv .txt{display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;cursor:pointer}.rvs .rv .txt.open{display:block}
 </style></head><body>
 
 <section class="hero">
@@ -139,15 +140,20 @@ footer{padding:22px 18px 40px;text-align:center;font-size:13px;color:var(--muted
     <p>신청서를 보내 주시면 제가 직접 카카오톡으로 연락드려요. 캐릭터 시안부터 완성까지 한 단계씩 보여 드리면서 두 분 이야기에 맞게 세심하게 만들어요. 입금도 운영자 본인 명의 계좌로만 받고 있어서, 진행하시면서 누가 만드는지 직접 확인하실 수 있어요. 궁금한 건 언제든 편하게 물어봐 주세요.</p>
     <p class="sign">— 러브레터 만든 사람, 소희</p>
   </div>
-  <div style="margin-top:18px"><small style="color:#b8354c;font-weight:700">실제 후기</small>
-  <div class="rv">
-    <img src="img/review_photo.jpg" alt="동○ 님의 100일 기념 케이크와 풍선" loading="lazy">
-    <div class="body">
-      <div class="stars" aria-label="5점 만점에 5점">★★★★★</div>
-      <p class="txt">“우리가 함께한 데이트와 여자친구가 했던 말들을 하나하나 담아 게임으로 만들어 줬더니, 정말 감동하더라고요. 100일 선물로 준비했는데 성공했어요!”</p>
-      <div class="meta">동○ 님 · 100일 선물</div>
+  <div class="rvs-wrap">
+    <div class="rvs-head"><b>실제 후기</b><div class="rvs-nav"><button type="button" data-d="-1" aria-label="이전 후기">‹</button><button type="button" data-d="1" aria-label="다음 후기">›</button></div></div>
+    <div class="rvs">
+      <!-- 후기 추가: 아래 <article> 하나를 복사해서 사진·별점·문구·이름만 바꾸면 돼요 -->
+      <article class="rv">
+        <img src="img/review_photo.jpg" alt="동○ 님의 100일 기념 케이크와 풍선" loading="lazy">
+        <div class="body">
+          <div class="src"><div class="stars" aria-label="5점 만점에 5점">★★★★★</div><span>100일 선물</span></div>
+          <p class="txt">“우리가 함께한 데이트와 여자친구가 했던 말들을 하나하나 담아 게임으로 만들어 줬더니, 정말 감동하더라고요. 100일 선물로 준비했는데 성공했어요!”</p>
+          <div class="meta">동○ 님 · 2026. 12. 19</div>
+        </div>
+      </article>
     </div>
-  </div></div>
+  </div>
 </div></section>
 
 <section class="band final"><div class="in">
@@ -168,4 +174,5 @@ for (let k = 0; k < 40; k++) h += `<i style="left:${(k * 37) % 100}%;width:${3 +
 s.innerHTML = h;
 }
 </script>
+<script>document.querySelectorAll('.rvs-wrap').forEach(w=>{const r=w.querySelector('.rvs');w.querySelectorAll('.rvs-nav button').forEach(b=>b.addEventListener('click',()=>r.scrollBy({left:(b.dataset.d==='1'?1:-1)*(r.clientWidth*.8),behavior:'smooth'})));r.querySelectorAll('.txt').forEach(t=>t.addEventListener('click',()=>t.classList.toggle('open')))});</script>
 </body></html>
