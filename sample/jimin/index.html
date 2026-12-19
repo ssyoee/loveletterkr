@@ -152,8 +152,8 @@ const GAME = (() => {
       { type: 'line', who: A, expr: 'smile', text: '신부 쪽이요. 서울에서 첫 KTX 타고 왔어요.' },
       { type: 'line', who: B, expr: 'smile', text: '그럼 돼지국밥은 드시고 가셔야죠. 제가 아는 데 있어요.' },
       { type: 'narr', text: '피로연이 끝나고,\n둘은 정말 국밥집에 갔다.' },
-      { type: 'memory', host: A, q: '결혼식 날, 우리 이름표는 어디 놓여 있었을까?', options: ['같은 테이블 바로 옆자리', '마주 보는 자리', '다른 테이블'], answer: 0,
-        right: '바로 옆자리! 신부가 일부러 그랬대.', wrong: '땡~ 팔꿈치가 닿을 만큼 가까웠어.', photo: 'photos/ep1.jpg', caption: '옆자리 하객' },
+      { type: 'memory', host: A, q: '국밥집에서 네가\n내 그릇에 몰래 넣어 준 건?', options: ['부추 한 줌', '고기 한 점 더', '다대기'], answer: 1,
+        right: '고기 한 점 더! 그때부터 좀 수상했어.', wrong: '땡~ 자기 그릇에서 덜어 준 거야.', photo: 'photos/ep1.jpg', caption: '옆자리 하객' },
 
       // 2. 고백
       { type: 'episode', no: 2, theme: '고백', title: '9시 반 플랫폼', date: '2023. 08. 26 · 서울역 KTX 플랫폼' },
@@ -163,8 +163,8 @@ const GAME = (() => {
       { type: 'line', who: B, expr: 'shy', text: '지민아, 이제 그냥 놀러 오는 사람 말고…' },
       { type: 'line', who: B, expr: 'shy', text: '보고 싶어서 오는 사람 하고 싶어. 우리 사귈래?' },
       { type: 'think', who: A, expr: 'smile', text: '400km는 생각보다 별거 아닐지도 몰라.' },
-      { type: 'memory', host: A, q: '도윤이 고백하고 탄 기차는 몇 시 출발이었을까?', options: ['밤 8시', '밤 9시 30분', '밤 10시 30분'], answer: 1,
-        right: '9시 30분! 문 닫히기 직전에 뛰어 탔지.', wrong: '땡~ 9시가 조금 넘었었어.', photo: 'photos/ep2.jpg', caption: '9시 반 플랫폼' },
+      { type: 'memory', host: A, q: '기차 문이 닫히기 직전,\n내가 한 대답은?', options: ['응, 사귀자', '다음 주에 말해 줄게', '조심히 가'], answer: 0,
+        right: '응, 사귀자! 문 닫히기 1초 전에 겨우 말했지.', wrong: '땡~ 기다리게 할 수가 없었어.', photo: 'photos/ep2.jpg', caption: '9시 반 플랫폼' },
 
       // 3. 가장 감동적이었던 순간
       { type: 'episode', no: 3, theme: '가장 감동적이었던 순간', title: '첫차 전복죽', date: '2024. 02 · 지민의 자취방' },
@@ -176,8 +176,8 @@ const GAME = (() => {
       { type: 'narr', text: '다음 날 아침 9시.\n초인종 소리에 나가 보니 도윤이 서 있었다.' },
       { type: 'line', who: B, expr: 'smile', text: '첫차 타고 왔어. 전복죽 식기 전에 먹자.' },
       { type: 'line', who: A, expr: 'cry', text: '부산에서 이거 하나 사 오려고…?' },
-      { type: 'memory', host: A, q: '도윤이 탄 첫차는 몇 시였을까?', options: ['새벽 5시 10분', '아침 7시', '아침 8시 30분'], answer: 0,
-        right: '새벽 5시 10분. 표 아직도 갖고 있어.', wrong: '땡~ 해 뜨기도 전이었어.', photo: 'photos/ep3.jpg', caption: '첫차 전복죽' },
+      { type: 'memory', host: A, q: '전복죽 봉투 안에\n같이 들어 있던 쪽지는?', options: ['약 꼭 챙겨 먹어', '아프지 마, 내가 갈게', '빨리 나아'], answer: 1,
+        right: '"아프지 마, 내가 갈게." 아직 지갑에 있어.', wrong: '땡~ 진짜로 와 버린 사람이 쓴 말이야.', photo: 'photos/ep3.jpg', caption: '첫차 전복죽' },
 
       // 4. 위기, 그리고 극복
       { type: 'episode', no: 4, theme: '위기, 그리고 극복', title: '중간에서 만나', date: '2024. 10 · 대전역' },

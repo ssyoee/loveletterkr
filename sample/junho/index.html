@@ -151,8 +151,8 @@ const GAME = (() => {
       { type: 'line', who: B, expr: 'smile', text: '처음이세요? 제 페이스 따라오시면 돼요.' },
       { type: 'line', who: A, expr: 'shy', text: '…혹시 조금만 더 천천히 가 주실 수 있어요?' },
       { type: 'narr', text: '그날 둘은 크루에서 꼴찌로 들어왔다.\n대신 이야기는 제일 많이 했다.' },
-      { type: 'memory', host: A, q: '처음 같이 뛴 날, 우리가 들어온 순서는?', options: ['1등', '중간쯤', '꼴찌'], answer: 2,
-        right: '꼴찌! 그래도 제일 즐거웠어.', wrong: '땡~ 맨 마지막이었잖아.', photo: 'photos/ep1.jpg', caption: '남산 러닝크루' },
+      { type: 'memory', host: A, q: '그날 결승점에서 네가\n제일 먼저 건넨 건?', options: ['물 한 병', '손수건', '에너지바'], answer: 0,
+        right: '물 한 병! 뚜껑까지 따서 줬지.', wrong: '땡~ 숨찬 사람한테 제일 필요한 거.', photo: 'photos/ep1.jpg', caption: '남산 러닝크루' },
 
       // 2. 고백
       { type: 'episode', no: 2, theme: '고백', title: '불멍', date: '2024. 12. 21 · 겨울 캠핑장' },
@@ -171,8 +171,8 @@ const GAME = (() => {
       { type: 'line', who: A, expr: 'sad', text: '이번에도 떨어지면 그냥 포기할래.' },
       { type: 'line', who: B, expr: 'smile', text: '세 번째가 원래 붙는 거야. 내가 장담해.' },
       { type: 'narr', text: '합격 발표 날, 시험장 밖에서\n태오가 꽃다발을 들고 기다리고 있었다.' },
-      { type: 'memory', host: A, q: '준호가 면허에 붙은 건 몇 번째 도전?', options: ['두 번째', '세 번째', '다섯 번째'], answer: 1,
-        right: '세 번째! 태오 말이 맞았어.', wrong: '땡~ 삼세판이었어.', photo: 'photos/ep3.jpg', caption: '세 번째 도로주행' },
+      { type: 'memory', host: A, q: '시험장 밖에서 네가\n들고 있던 꽃은?', options: ['장미', '해바라기', '튤립'], answer: 1,
+        right: '해바라기! 붙으면 활짝 웃으라고.', wrong: '땡~ 크고 노란 꽃이었어.', photo: 'photos/ep3.jpg', caption: '세 번째 도로주행' },
 
       // 4. 위기, 그리고 극복
       { type: 'episode', no: 4, theme: '위기, 그리고 극복', title: '늦은 기념일', date: '2025. 12 · 동네 포장마차' },
@@ -181,8 +181,8 @@ const GAME = (() => {
       { type: 'line', who: A, expr: 'sad', text: '미안해. 나 진짜 까먹었어.' },
       { type: 'line', who: B, expr: 'base', text: '나도야. 대신 오늘 하자. 늦은 기념일.' },
       { type: 'narr', text: '포장마차 오뎅 옆에\n초 하나 꽂은 작은 케이크가 놓였다.' },
-      { type: 'memory', host: A, q: '늦은 기념일, 케이크에 꽂은 초는 몇 개?', options: ['한 개', '두 개', '열두 개'], answer: 0,
-        right: '한 개! 1주년이니까.', wrong: '땡~ 딱 1년이었잖아.', photo: 'photos/ep4.jpg', caption: '늦은 기념일' },
+      { type: 'memory', host: A, q: '늦은 기념일 포장마차에서\n서로 한 약속은?', options: ['내년엔 절대 안 까먹기', '기념일은 무조건 포장마차', '케이크는 매년 내가'], answer: 0,
+        right: '내년엔 절대 안 까먹기. 이번엔 달력에 세 번 적었어.', wrong: '땡~ 다시는 놓치지 말자고 했잖아.', photo: 'photos/ep4.jpg', caption: '늦은 기념일' },
 
       // 5. 또 한 번의 감동
       { type: 'episode', no: 5, theme: '또 한 번의 감동', title: '보리', date: '2026. 03 · 우리 집' },
@@ -190,8 +190,8 @@ const GAME = (() => {
       { type: 'narr', text: '같이 살기 시작하고 첫 봄.\n작은 갈색 강아지가 집에 왔다.' },
       { type: 'line', who: B, expr: 'smile', text: '이름은 네가 정해.' },
       { type: 'line', who: A, expr: 'smile', text: '보리 어때? 털 색이 딱 볶은 보리 색이야.' },
-      { type: 'memory', host: A, q: '우리 강아지 이름은?', options: ['콩이', '보리', '라떼'], answer: 1,
-        right: '보리! 이제 셋이 같이 뛰자.', wrong: '땡~ 곡식 이름이야.', photo: 'photos/ep5.jpg', caption: '보리' },
+      { type: 'memory', host: A, q: '보리가 집에 온 첫날 밤,\n잠든 곳은?', options: ['자기 방석', '우리 둘 사이', '현관 앞'], answer: 1,
+        right: '우리 둘 사이! 그날부터 침대가 좁아졌어.', wrong: '땡~ 제일 따뜻한 자리였어.', photo: 'photos/ep5.jpg', caption: '보리' },
 
       // 피날레
       { type: 'mark', label: 'FINALE · 2주년' },
