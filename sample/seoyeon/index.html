@@ -156,8 +156,8 @@ const GAME = (() => {
       { type: 'line', who: B, expr: 'smile', text: '사진보다 실물이 훨씬 낫네요. 아, 이거 칭찬이에요.' },
       { type: 'line', who: A, expr: 'shy', text: '저도요. 목소리는 메시지보다 훨씬 다정하시고요.' },
       { type: 'narr', text: '라떼 한 잔으로 시작한 만남은\n저녁까지 이어졌다.' },
-      { type: 'memory', host: A, q: '첫 만남 끝에\n네가 한 말은?', options: ['다음엔 제가 살게요', '조심히 들어가세요', '연락할게요'], answer: 0,
-        right: '"다음엔 제가 살게요." 그게 두 번째 약속이 됐지.', wrong: '땡~ 다음 만남을 약속한 말이었어.', photo: 'photos/ep1.jpg', caption: '2주 만의 첫 만남' },
+      { type: 'memory', host: A, q: '첫 만남 끝에 네가\n몰래 한 일은?', options: ['쿠폰 도장 두 개 받기', '커피값 먼저 계산하기', '케이크 포장하기'], answer: 1,
+        right: '커피값 먼저 계산! 그래서 다음은 내가 사기로 했지.', wrong: '땡~ 계산대에서 한 일이야.', photo: 'photos/ep1.jpg', caption: '2주 만의 첫 만남' },
 
       { type: 'episode', no: 2, theme: '고백', title: '우산 하나', date: '2024. 05. 11 · 퇴근길 버스정류장' },
       { type: 'scene', bg: 'rain', cast: [] },
@@ -173,8 +173,8 @@ const GAME = (() => {
       { type: 'narr', text: '하은의 마감 주간, 연일 이어진 야근.\n밤 10시, 서연이 로비로 내려오라고 했다.' },
       { type: 'line', who: A, expr: 'smile', text: '저녁 안 먹었지? 계란말이 많이 넣었어.' },
       { type: 'line', who: B, expr: 'cry', text: '이거 직접 싼 거야…?' },
-      { type: 'memory', host: A, q: '도시락 뚜껑에\n붙여 둔 쪽지는?', options: ['오늘도 수고했어', '밥 꼭 먹어', '보고 싶어서 왔어'], answer: 0,
-        right: '"오늘도 수고했어." 아직 모니터에 붙어 있대.', wrong: '땡~ 야근하는 사람한테 해 주고 싶은 말.', photo: 'photos/ep3.jpg', caption: '밤 10시의 도시락' },
+      { type: 'memory', host: A, q: '도시락 가방 안에\n같이 들어 있던 건?', options: ['따뜻한 보리차', '마카롱', '핫팩'], answer: 0,
+        right: '따뜻한 보리차! 텀블러째 두고 갔지.', wrong: '땡~ 밥이랑 같이 마시는 거야.', photo: 'photos/ep3.jpg', caption: '밤 10시의 도시락' },
 
       { type: 'episode', no: 4, theme: '위기, 그리고 극복', title: '한강 라면', date: '2025. 10 · 한강공원' },
       { type: 'scene', bg: 'river', cast: [] },
@@ -182,8 +182,8 @@ const GAME = (() => {
       { type: 'line', who: B, expr: 'sad', text: '나한테 기대도 된다고 했잖아.' },
       { type: 'line', who: A, expr: 'sad', text: '미안. 혼자 버티는 게 익숙해서 그랬어.' },
       { type: 'narr', text: '그날 밤, 한강 편의점 라면 앞에서\n둘은 다시 웃었다.' },
-      { type: 'memory', host: A, q: '화해하던 밤,\n서로에게 한 약속은?', options: ['힘들면 먼저 말하기', '싸우면 바로 한강 오기', '라면은 반반'], answer: 0,
-        right: '힘들면 먼저 말하기. 그 뒤로 정말 그렇게 하고 있어.', wrong: '땡~ 혼자 버티지 말자는 약속이었어.', photo: 'photos/ep4.jpg', caption: '한강 라면' },
+      { type: 'memory', host: A, q: '화해하던 밤, 네가\n내 어깨에 덮어 준 건?', options: ['담요', '네 겉옷', '목도리'], answer: 1,
+        right: '네 겉옷! 정작 너는 덜덜 떨었잖아.', wrong: '땡~ 네가 입고 있던 거야.', photo: 'photos/ep4.jpg', caption: '한강 라면' },
 
       { type: 'episode', no: 5, theme: '또 한 번의 감동', title: '모카', date: '2026. 03 · 우리 집' },
       { type: 'scene', bg: 'cat', cast: [] },

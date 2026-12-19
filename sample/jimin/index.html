@@ -169,8 +169,8 @@ const GAME = (() => {
       { type: 'line', who: B, expr: 'shy', text: '지민아, 이제 그냥 놀러 오는 사람 말고…' },
       { type: 'line', who: B, expr: 'shy', text: '보고 싶어서 오는 사람 하고 싶어. 우리 사귈래?' },
       { type: 'think', who: A, expr: 'smile', text: '400km는 생각보다 별거 아닐지도 몰라.' },
-      { type: 'memory', host: A, q: '기차 문이 닫히기 직전,\n내가 한 대답은?', options: ['응, 사귀자', '다음 주에 말해 줄게', '조심히 가'], answer: 0,
-        right: '응, 사귀자! 문 닫히기 1초 전에 겨우 말했지.', wrong: '땡~ 기다리게 할 수가 없었어.', photo: 'photos/ep2.jpg', caption: '9시 반 플랫폼' },
+      { type: 'memory', host: A, q: '대답 대신\n내가 그 자리에서 한 일은?', options: ['다음 주 부산행 기차 예매', '기차에 같이 올라타기', '플랫폼 사진 찍기'], answer: 0,
+        right: '다음 주 부산행 예매! 그게 내 대답이었어.', wrong: '땡~ 휴대폰으로 뭔가 했잖아.', photo: 'photos/ep2.jpg', caption: '9시 반 플랫폼' },
 
       // 3. 가장 감동적이었던 순간
       { type: 'episode', no: 3, theme: '가장 감동적이었던 순간', title: '첫차 전복죽', date: '2024. 02 · 지민의 자취방' },
@@ -182,8 +182,8 @@ const GAME = (() => {
       { type: 'narr', text: '다음 날 아침 9시.\n초인종 소리에 나가 보니 도윤이 서 있었다.' },
       { type: 'line', who: B, expr: 'smile', text: '첫차 타고 왔어. 전복죽 식기 전에 먹자.' },
       { type: 'line', who: A, expr: 'cry', text: '부산에서 이거 하나 사 오려고…?' },
-      { type: 'memory', host: A, q: '전복죽 봉투 안에\n같이 들어 있던 쪽지는?', options: ['약 꼭 챙겨 먹어', '아프지 마, 내가 갈게', '빨리 나아'], answer: 1,
-        right: '"아프지 마, 내가 갈게." 아직 지갑에 있어.', wrong: '땡~ 진짜로 와 버린 사람이 쓴 말이야.', photo: 'photos/ep3.jpg', caption: '첫차 전복죽' },
+      { type: 'memory', host: A, q: '전복죽 봉투 안에\n같이 들어 있던 건?', options: ['목캔디', '비타민 음료', '해열 시트'], answer: 2,
+        right: '해열 시트! 이마에 직접 붙여 줬지.', wrong: '땡~ 열날 때 이마에 붙이는 거야.', photo: 'photos/ep3.jpg', caption: '첫차 전복죽' },
 
       // 4. 위기, 그리고 극복
       { type: 'episode', no: 4, theme: '위기, 그리고 극복', title: '대전역 벤치', date: '2024. 10 · 대전역' },
@@ -199,14 +199,14 @@ const GAME = (() => {
         right: '튀김소보로! 부스러기 엄청 흘렸지.', wrong: '땡~ 대전 하면 그거잖아.', photo: 'photos/ep4.jpg', caption: '대전역 벤치' },
 
       // 5. 또 한 번의 감동
-      { type: 'episode', no: 5, theme: '또 한 번의 감동', title: '출발했어 앨범', date: '2026. 03 · 서울, 우리 집' },
+      { type: 'episode', no: 5, theme: '또 한 번의 감동', title: '같은 도시, 첫날', date: '2026. 03 · 서울, 우리 집' },
       { type: 'scene', bg: 'home', cast: [] },
       { type: 'narr', text: '도윤이 서울 지사로 발령을 받았다.\n롱디 끝, 같은 도시에서 첫 이삿날.' },
       { type: 'line', who: B, expr: 'base', text: '이 앨범은 뭐야? 꽤 두껍네.' },
-      { type: 'line', who: A, expr: 'shy', text: '열어 봐. 그동안 네가 보낸 "출발했어"야.' },
-      { type: 'narr', text: '기차에 오를 때마다 도윤이 보내던 한마디.\n2년 치 캡처가 한 장 한 장 인화돼 있었다.' },
-      { type: 'memory', host: A, q: '앨범 마지막 장에\n내가 적어 둔 말은?', options: ['이제 출발 안 해도 돼', '다음 역은 서울역', '고생했어, 롱디'], answer: 0,
-        right: '"이제 출발 안 해도 돼." 우리, 같은 집이니까.', wrong: '땡~ 더는 기차 안 타도 된다는 말이야.', photo: 'photos/ep5.jpg', caption: '출발했어 앨범' },
+      { type: 'line', who: A, expr: 'shy', text: '열어 봐. 우리 사진이야.' },
+      { type: 'narr', text: '결혼식 하객석부터 대전역 벤치까지,\n2년 동안 찍은 사진이 한 장씩 꽂혀 있었다.' },
+      { type: 'memory', host: A, q: '앨범 마지막 장에\n끼워 둔 건?', options: ['커플링', '우리 집 열쇠', 'KTX 승차권'], answer: 1,
+        right: '우리 집 열쇠! 이제 같은 문으로 들어오니까.', wrong: '땡~ 오늘부터 같이 쓰는 거야.', photo: 'photos/ep5.jpg', caption: '같은 도시, 첫날' },
 
       // 피날레
       { type: 'mark', label: 'FINALE · 1000일' },
@@ -218,7 +218,7 @@ const GAME = (() => {
         { src: 'photos/ep2.jpg', caption: '9시 반 플랫폼', bg: 'platform', cast: [] },
         { src: 'photos/ep3.jpg', caption: '첫차 전복죽', bg: 'room', cast: [] },
         { src: 'photos/ep4.jpg', caption: '대전역 벤치', bg: 'daejeon', cast: [] },
-        { src: 'photos/ep5.jpg', caption: '출발했어 앨범', bg: 'home', cast: [] },
+        { src: 'photos/ep5.jpg', caption: '같은 도시, 첫날', bg: 'home', cast: [] },
       ] },
       { type: 'letter', bg: 'home', from: '— 지민', button: '다 읽었어',
         text: '도윤아, 1000일 축하해.\n\n결혼식 옆자리에서 국밥 먹으러 가자던 사람이 이렇게 오래 내 옆에 있을 줄 몰랐어.\n\n플랫폼에서 고백하던 날, 첫차 타고 들고 온 전복죽, 대전역에서 나눠 먹은 튀김소보로까지. 400km가 멀다고 느껴질 때마다 네가 먼저 반을 와 줬어.\n\n이제 "출발했어" 대신 "다녀왔어"를 듣네. 그게 아직도 신기해.\n\n앞으로는 기차 시간 말고, 우리 시간 얘기만 하자.' },
