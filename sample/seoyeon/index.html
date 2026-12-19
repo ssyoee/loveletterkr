@@ -1464,6 +1464,15 @@ if (load()) $('bCont').style.display = 'block';
 show('title', true);
 
 </script>
+<script>
+/* A/B: A=긴 신청서(OQPoW7), B=짧은 신청서(4akDkX). 방문자마다 고정 배정 */
+(function(){var v;try{v=localStorage.getItem('llab')}catch(e){}
+if(v!=='A'&&v!=='B'){v=Math.random()<0.5?'A':'B';try{localStorage.setItem('llab',v)}catch(e){}}
+var u={A:'https://tally.so/r/OQPoW7',B:'https://tally.so/r/4akDkX'}[v];
+document.querySelectorAll('a[href*="tally.so/r/OQPoW7"]').forEach(function(a){a.href=u;var k=a.getAttribute('data-goatcounter-click');if(k)a.setAttribute('data-goatcounter-click',k+'-'+v)});
+window.addEventListener('load',function(){setTimeout(function(){if(window.goatcounter&&goatcounter.count)goatcounter.count({path:'ab-view-'+v+'-seoyeon',title:'A/B 노출 '+v,event:true})},800)});
+})();
+</script>
 <script data-goatcounter="https://loveletterkr.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
