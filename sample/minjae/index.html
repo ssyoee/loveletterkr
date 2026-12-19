@@ -145,15 +145,15 @@ const GAME = (() => {
     },
     script: [
       // 1. 첫 만남
-      { type: 'episode', no: 1, theme: '첫 만남', title: '같은 문장', date: '2024. 03 · 동네 독서모임' },
+      { type: 'episode', no: 1, theme: '첫 만남', title: '같은 장면', date: '2024. 03 · 동네 독서모임' },
       { type: 'scene', bg: 'bookclub', cast: [] },
-      { type: 'narr', text: '퇴근 후 처음 나가 본 동네 독서모임.\n이번 달 책은 에리히 프롬의 『사랑의 기술』이었다.' },
-      { type: 'line', who: B, expr: 'base', text: '첫 문장에 밑줄 치셨어요? "사랑은 기술인가?" 저도 거기 쳤거든요.' },
-      { type: 'line', who: A, expr: 'surprised', text: '네, 첫 줄부터 질문을 던지는 게 좋더라고요.' },
+      { type: 'narr', text: '퇴근 후 처음 나가 본 동네 독서모임.\n이번 달 책은 로맹 가리의 『자기 앞의 생』이었다.' },
+      { type: 'line', who: B, expr: 'base', text: '저는 모모가 우산 잃어버리는 장면이 제일 마음에 남더라고요.' },
+      { type: 'line', who: A, expr: 'surprised', text: '어, 저도요! 저도 거기 밑줄 쳤어요.' },
       { type: 'line', who: B, expr: 'smile', text: '다음 달 책은 제가 빌려드릴게요.' },
       { type: 'narr', text: '모임이 끝나고, 둘은 같은 방향 지하철을 탔다.' },
-      { type: 'memory', host: A, q: '우리가 처음 만난 날 독서모임 책은?', options: ['데미안', '사랑의 기술', '어린 왕자'], answer: 1,
-        right: '『사랑의 기술』! 첫 문장부터 같이 밑줄 쳤지.', wrong: '땡~ 에리히 프롬 책이었어.', photo: 'photos/ep1.jpg', caption: '같은 문장' },
+      { type: 'memory', host: A, q: '그날 책에서 마지막에 모모가 잃어버렸던 사물은?', options: ['시계', '우산', '편지'], answer: 1,
+        right: '우산! 그 얘기하다가 우리 처음 말 텄잖아.', wrong: '땡~ 비 올 때 쓰는 거야.', photo: 'photos/ep1.jpg', caption: '같은 장면' },
 
       // 2. 고백
       { type: 'episode', no: 2, theme: '고백', title: '한강 라면', date: '2024. 05. 17 · 반포 한강공원' },
@@ -207,14 +207,14 @@ const GAME = (() => {
       { type: 'narr', text: '1년 뒤, 다시 크리스마스이브.\n민재가 그 트리 앞에서 기다리고 있다.' },
       { type: 'line', who: A, expr: 'smile', text: '도현아, 우리 장면들 다시 볼래?' },
       { type: 'montage', caption: '우리의 장면들', items: [
-        { src: 'photos/ep1.jpg', caption: '같은 문장', bg: 'bookclub', cast: both },
+        { src: 'photos/ep1.jpg', caption: '같은 장면', bg: 'bookclub', cast: both },
         { src: 'photos/ep2.jpg', caption: '한강 라면', bg: 'hangang', cast: both },
         { src: 'photos/ep3.jpg', caption: '알람 다섯 개', bg: 'concert', cast: both },
         { src: 'photos/ep4.jpg', caption: '새벽 캔커피', bg: 'studycafe', cast: both },
         { src: 'photos/ep5.jpg', caption: '첫 크리스마스', bg: 'xmas', cast: both },
       ] },
       { type: 'letter', bg: 'xmas', from: '— 민재', button: '다 읽었어',
-        text: '도현아, 메리 크리스마스.\n\n『사랑의 기술』 첫 문장에 같이 밑줄 친 걸 알았을 때부터, 이상하게 너랑은 말이 잘 통했어.\n\n한강에서 불어 버린 라면, 점심시간 알람으로 구한 검정치마 티켓, 스터디카페 책상 위의 캔커피까지. 생각해 보면 너는 늘 말보다 먼저 움직이는 사람이었어.\n\n싸운 날에도 먼저 손 내밀어 줘서 고마워. 덕분에 나도 조금 더 다정한 사람이 됐어.\n\n올해도 같이 있어 줘서 고마워. 이번엔 내가 먼저 물어볼게.' },
+        text: '도현아, 메리 크리스마스.\n\n『자기 앞의 생』 우산 장면에 같이 밑줄 친 걸 알았을 때부터, 이상하게 너랑은 말이 잘 통했어.\n\n한강에서 불어 버린 라면, 점심시간 알람으로 구한 검정치마 티켓, 스터디카페 책상 위의 캔커피까지. 생각해 보면 너는 늘 말보다 먼저 움직이는 사람이었어.\n\n싸운 날에도 먼저 손 내밀어 줘서 고마워. 덕분에 나도 조금 더 다정한 사람이 됐어.\n\n올해도 같이 있어 줘서 고마워. 이번엔 내가 먼저 물어볼게.' },
       { type: 'question', question: '내년 크리스마스도\n나랑 같이 보낼래?', buttons: ['응!', '당연하지'] },
       { type: 'final', lines: ['메리 크리스마스, 도현아.', '올해도 고마웠어.'] },
       { type: 'credits', big: 'Merry Christmas', lines: ['Made for 도현', 'from 민재', '2024. 05. 17 — 처음 사귄 날부터'] },
