@@ -102,6 +102,12 @@ html,body{width:100%;height:100%;background:#1e1626;overflow:hidden;font-family:
 #crMade{font-size:15px;line-height:2}
 #crDate{font-size:13px;opacity:.7;margin-top:6px}
 #credits .opt{margin-top:28px;width:70%}
+#credits a.cta{display:block;margin:28px auto 0;width:70%;text-decoration:none;background:#e8798f;color:#fff;border-color:#e8798f;font-weight:800;box-sizing:border-box}
+#ctaSub{font-size:12.5px;opacity:.85;margin-top:8px}
+#credits #bAgain{margin-top:14px;background:transparent;color:#fff;border:1px solid rgba(255,255,255,.6);font-size:14px}
+.tb.mk{margin-left:auto;text-decoration:none;background:#e8798f;color:#fff;border-color:#e8798f;font-weight:700}
+.tb{white-space:nowrap;flex-shrink:0}
+#epLabel{min-width:0;flex-shrink:1;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 img.fit{object-fit:contain !important;background:#f4ece6 !important}
 #burst{position:absolute;inset:0;pointer-events:none;z-index:70}
 #burst span{position:absolute;color:#f2b6c6;font-size:22px;opacity:0;text-shadow:0 0 8px #fff}
@@ -112,7 +118,7 @@ img.fit{object-fit:contain !important;background:#f4ece6 !important}
 <body>
 <div id="wrap"><div id="stage">
   <canvas id="scene"></canvas>
-  <div id="top"><div id="epLabel" style="display:none"></div><button class="tb" id="bSound">♪ ON</button><button class="tb" id="bSkip">Next episode ▶</button></div>
+  <div id="top"><div id="epLabel" style="display:none"></div><button class="tb" id="bSound">♪ ON</button><button class="tb" id="bSkip">Next episode ▶</button><a class="tb mk" id="bMakeTop" href="https://tally.so/r/BE1ejR" target="_blank" rel="noopener" data-goatcounter-click="en-make-top-maya" data-goatcounter-title="EN sample top make (maya)">Make yours</a></div>
   <div id="box"><div id="name"></div><div id="text"></div><div id="more">▼</div></div>
   <div class="ov" id="title"><div id="tPol"><img id="tImg" alt=""></div><div id="tTitle"></div><div id="tSub"></div><input id="pw" inputmode="numeric" autocomplete="off" placeholder="Our secret password" style="display:none;width:100%;padding:12px 14px;border-radius:14px;border:1.5px solid #ecdcd2;font:inherit;font-size:16px;text-align:center;margin-bottom:6px;background:#fffaf4;color:#6a5048"><div id="pwMsg" style="font-size:13px;color:#c45664;min-height:18px"></div><button class="opt" id="bStart">Start</button><button class="opt" id="bCont" style="display:none">Continue</button></div>
   <div class="ov" id="card"><div id="cNo"></div><div id="cTitle"></div><div id="cDate"></div><div id="cDots"></div><div class="tap">Tap to start</div></div>
@@ -123,7 +129,7 @@ img.fit{object-fit:contain !important;background:#f4ece6 !important}
   <div class="ov" id="ring"><div class="box"><div class="spark"></div><div class="boxBase"></div><div class="rg"></div><div class="boxLid"></div></div><div id="rQ"></div><div id="rBtns"></div></div>
   <div class="ov" id="ask"><div id="aQ"></div><div id="aBtns"></div></div>
   <div class="ov" id="final"><div id="fText"></div></div>
-  <div class="ov" id="credits"><div id="crBig"></div><div id="crMade"></div><div id="crDate"></div><button class="opt" id="bAgain">Play again</button></div>
+  <div class="ov" id="credits"><div id="crBig"></div><div id="crMade"></div><div id="crDate"></div><a class="opt cta" id="bMake" href="https://tally.so/r/BE1ejR" target="_blank" rel="noopener" data-goatcounter-click="en-make-end-maya" data-goatcounter-title="EN sample end make (maya)">Make one for us 💌</a><div id="ctaSub">Your story, made into a game within 24 hours</div><button class="opt" id="bAgain">Play again</button></div>
   <div id="burst"></div>
   <div id="fade"></div>
 </div></div>
@@ -1679,6 +1685,7 @@ $('pw').addEventListener('click', e => e.stopPropagation());
 $('pw').addEventListener('keydown', e => { e.stopPropagation(); if (e.key === 'Enter') $('bStart').click(); });
 $('bStart').onclick = e => { e.stopPropagation(); gate(() => start(0)); };
 $('bCont').onclick = e => { e.stopPropagation(); gate(() => start(load())); };
+['bMake','bMakeTop'].forEach(id => $(id).addEventListener('click', e => e.stopPropagation()));
 $('bAgain').onclick = e => { e.stopPropagation(); S.bg = 'title'; start(0); };
 $('bSound').onclick = e => { e.stopPropagation(); audio(); soundOn = !soundOn; bgm(); $('bSound').textContent = soundOn ? '♪ ON' : '♪ OFF'; };
 $('bSkip').onclick = e => {
